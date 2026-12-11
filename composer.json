@@ -1,0 +1,39 @@
+{
+    "name": "stackealabs/avisa-php",
+    "description": "SDK de PHP para la API de Avisa (Stackea Labs): eventos de negocio a conversaciones de WhatsApp",
+    "type": "library",
+    "keywords": [
+        "avisa",
+        "whatsapp",
+        "whatsapp-cloud-api",
+        "recordatorios",
+        "webhooks",
+        "sdk",
+        "stackea-labs"
+    ],
+    "homepage": "https://avisa.stackealabs.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Stackea Labs",
+            "homepage": "https://avisa.stackealabs.com"
+        }
+    ],
+    "support": {
+        "docs": "https://avisa.stackealabs.com/docs"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Avisa\\Sdk\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
